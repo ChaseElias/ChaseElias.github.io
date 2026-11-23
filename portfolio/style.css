@@ -11,8 +11,7 @@ body {
     box-shadow: 0 1px 25px rgba(0, 0, 0, 1);
 
     color: white;
-    font-family: "Pantogrem-Regular", "Mont-HeavyDEMO";
-    src: url(fonts/Mont-HeavyDEMO.otf);
+    font-family: "Fredoka-Bold", "Mont-HeavyDEMO";
 
     display: grid;
     grid-template-columns: 1fr;
@@ -38,7 +37,9 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 
+    gap: 10px 30px;
     padding: 10px 30px;
     background-color: rgba(20, 15, 30, 0.5);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
@@ -74,6 +75,7 @@ nav a {
 nav a:hover {
     background-color: #7e1ce7;
     color: rgb(192, 192, 192);
+    scale: 1.05;
 }
 
 main   {
@@ -108,6 +110,10 @@ footer a {
     color: whitesmoke;
 }
 
+footer img:hover {
+    scale: 1.05;
+}
+
 
 
 .content-box {
@@ -115,7 +121,7 @@ footer a {
     text-align: center;
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
     width: 70%;
-    max-width: 600px;
+    max-width: 6000px;
     margin-bottom: 20px;
 
     background-color: #090138;
@@ -130,7 +136,7 @@ footer a {
 }
 
 .content-box a:hover {
-    color: rgb(93, 184, 153)
+    color: rgb(93, 184, 153);
 }
 
 .content-box2 {
@@ -138,7 +144,7 @@ footer a {
     text-align: center;
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
     width: 70%;
-    max-width: 350px;
+    max-width: 3500px;
     margin-bottom: 20px;
 
     background-color: #090138;
@@ -153,14 +159,14 @@ footer a {
 }
 
 .content-box2 a:hover {
-    color: rgb(93, 184, 153)
+    color: rgb(93, 184, 153);
 }
 
 .video-1 {
     font-size: 1.1rem;
     text-align: center;
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 
     background-color: #7E16CE;
     padding: 10px;
@@ -196,33 +202,67 @@ footer a {
 
 .prosjekter-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
     width: 90%;
 }
 
+.prosjekter-grid img {
+    max-width: 100%; 
+    height: auto;
+}
 
+.prosjekter-grid img:hover {
+    scale: 1.025;
+}
 
 
 @font-face {
-    font-family: "Pantogrem-Regular";
-    src: url(fonts/Pantogrem-Regular.otf);
+    font-family: "Fredoka-Bold";
+    src: url(fonts/Fredoka-Bold.ttf);
     font-weight: 90;
     font-size: 90;
 
     unicode-range: U+00C6, U+00E6, U+00D8, U+00F8, U+00C5, U+00E5;
 
-    size-adjust: 125%; 
+    size-adjust: 110%; 
 }
-
-
-
-
-
 
 @font-face {
     font-family: "Mont-HeavyDEMO";
     src: url(fonts/Mont-HeavyDEMO.otf);
     font-weight: 100;
     font-size: 100;   
+}
+
+.video-1 svg {
+    scale: 3;
+    position: relative;
+    left: 50%;
+    bottom: 17.5%;
+    z-index: 3;
+}
+
+.video-2 svg {
+    scale: 3;
+    position: relative;
+    left: 50%;
+    bottom: 17.5%;
+    z-index: 3;
+}
+
+.video-3 svg {
+    scale: 3;
+    position: relative;
+    left: 50%;
+    bottom: 17.5%;
+    z-index: 3;
+}
+
+svg {
+    pointer-events: none;
+}
+
+a:visited {
+    color: white;
 }
