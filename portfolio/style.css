@@ -1,5 +1,7 @@
 html {
     background-color: rgb(186, 95, 255)
+
+    /* Dette er fargen bak selve siden, og vises kun om bredden er større en 1280p  */
 }
 
 body {
@@ -22,13 +24,20 @@ body {
     "main"
     "footer";
 
+    /* Her er selve oppsettet av nettsiden, grid er brukt for strukturen, 
+    og her har vi også f. eks. margin som midstiller hele greien, velger hovedfonts for nettsiden,
+    og du setter maks bredde for hvor stor nettsiden egentlig skal være */
 }
 
 header {
     grid-area: header; 
-    color: white; 
-    text-align: center;   
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
+    background-color: rgba(20, 15, 30, 0.5);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+    gap: 10px 30px;
+    padding: 10px 30px;
+
+    /* Dette er teksten på toppen av nettsiden */
 }
 
 nav {
@@ -39,10 +48,9 @@ nav {
     align-items: center;
     flex-wrap: wrap;
 
-    gap: 10px 30px;
-    padding: 10px 30px;
-    background-color: rgba(20, 15, 30, 0.5);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+
+
+    /* Dette er litt design, men hovedsaklig plassering til knappene til navigasjonen */
 }
 
 nav ul {
@@ -52,12 +60,16 @@ nav ul {
 
     display: flex;
     gap: 15px;
+
+    /* Denne delen får knappene til å gå bortover istedet for nedover */
 }
 
 .nav-name {
     color: white;
     font-size: 1.25rem;
     font-weight: bold;
+
+    /* Denne delen passer på at navnet mitt i toppen av venstre hjørne er stort og synlig */
 }
 
 nav a {
@@ -70,12 +82,16 @@ nav a {
     border-radius: 10px;
     text-align: center;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+
+    /* Denne delen designer knappene til navigasjon */
 }
 
 nav a:hover {
     background-color: #7e1ce7;
     color: rgb(192, 192, 192);
     scale: 1.05;
+
+    /* Her legger vi til en hover animasjon til knappene i navigasjon */
 }
 
 main   {
@@ -84,14 +100,14 @@ main   {
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    /* Denne delen midtstiller alt på skjermen, og passer på at det er litt mellomrom og luft mellom ting */
 }
 
-main img {
-    width: 90%;
-    height: 175px;
+main a:hover {
+    color: rgb(194, 193, 193);
 
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-    border-radius: 6px;
+    /* Gjør at lenker blir mørkere farge når musepeker er over en link */
 }
 
 footer {
@@ -103,15 +119,14 @@ footer {
     background-color: rgba(20, 15, 30, 0.5);
     padding: 10px 30px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
-}
 
-footer a {
-    text-decoration: none;
-    color: whitesmoke;
+    /* Legger til en fin bakgrunn på footer, og midstiller content (teksten) */
 }
 
 footer img:hover {
     scale: 1.05;
+
+    /* Liten animasjon for å få det til å se ut som du faktisk klikker / går over en knapp */
 }
 
 
@@ -121,22 +136,15 @@ footer img:hover {
     text-align: center;
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
     width: 70%;
-    max-width: 6000px;
+    max-width: 750px;
     margin-bottom: 20px;
 
     background-color: #090138;
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
 
-.content-box a {
-    text-decoration: none;
-    color: aquamarine;
-}
-
-.content-box a:hover {
-    color: rgb(93, 184, 153);
+    /* Dekorasjon til "Litt om meg" boksen */
 }
 
 .content-box2 {
@@ -144,77 +152,73 @@ footer img:hover {
     text-align: center;
     text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
     width: 70%;
-    max-width: 3500px;
+    max-width: 650px;
     margin-bottom: 20px;
 
-    background-color: #090138;
+    background-color: #2f1f88;
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+
+    /* Dekorasjon til "Prosjekter" boksen */
 }
-
-.content-box2 a {
-    text-decoration: none;
-    color: aquamarine;
-}
-
-.content-box2 a:hover {
-    color: rgb(93, 184, 153);
-}
-
-.video-1 {
-    font-size: 1.1rem;
-    text-align: center;
-    text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
-    margin-bottom: 10px;
-
-    background-color: #7E16CE;
-    padding: 10px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
-
-.video-2 {
-    font-size: 1.1rem;
-    text-align: center;
-    text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
-    margin-bottom: 20px;
-
-    background-color: #7E16CE;
-    padding: 10px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
-
-.video-3 {
-    font-size: 1.1rem;
-    text-align: center;
-    text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
-    margin-bottom: 20px;
-
-    background-color: #7E16CE;
-    padding: 10px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-}
-
-
 
 .prosjekter-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
     width: 90%;
-}
 
-.prosjekter-grid img {
-    max-width: 100%; 
-    height: auto;
+    /* Denne delen passer på at videobokser er på rader ved siden av hverandre (maks 3), 
+    og at det blir ferre bokser som vises dersom skjermen er mindre  */
 }
 
 .prosjekter-grid img:hover {
     scale: 1.025;
+
+    /* Simpel hover animasjon for bildene for å gi "klikkbar" effekt */
 }
+
+.video-boks {
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+    min-width: 0;
+
+    font-size: 1.1rem;
+    text-align: center;
+    text-shadow: 0 2px 1px rgba(0, 0, 0, 0.8);
+
+    background-color: #7E16CE;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+
+    /* Dette er design til selve boksen hvor video og tekst / info ligger  */
+}
+
+.video-bilde {
+    display: block;
+    margin-top: auto;
+    padding-top: 15px;
+
+    /* Denne delen passer på at bildet blir på bunnen av boksen sin, og at det blir samme sted per boks  */
+}
+
+.video-bilde img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.9);
+
+    /* Her passer vi på at bildene har riktig størrelse og ikke er for store eller for små. 
+    Det er også her vi vil få mulighet til å redigere og stilsette bilde som f. eks. skygge og runde hjørner */
+}
+
+
 
 
 @font-face {
@@ -226,6 +230,9 @@ footer img:hover {
     unicode-range: U+00C6, U+00E6, U+00D8, U+00F8, U+00C5, U+00E5;
 
     size-adjust: 110%; 
+
+    /* Hovedfont støtter ikke Æ, Ø, Å, så derfor legger vi inn en annen font som kan støtte disse bokstavene,
+    og legger til unicode for bokstavene for å vise hva som skal være annerledes fra */
 }
 
 @font-face {
@@ -233,36 +240,23 @@ footer img:hover {
     src: url(fonts/Mont-HeavyDEMO.otf);
     font-weight: 100;
     font-size: 100;   
+
+    /* Dette er hovedfont som blir brukt på nettsiden */
 }
 
-.video-1 svg {
-    scale: 3;
-    position: relative;
-    left: 50%;
-    bottom: 17.5%;
-    z-index: 3;
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Denne koden er lagt til for en "scrolle" animasjon når du trykker en av knappene i navigasjon / header.  */
 }
 
-.video-2 svg {
-    scale: 3;
-    position: relative;
-    left: 50%;
-    bottom: 17.5%;
-    z-index: 3;
-}
-
-.video-3 svg {
-    scale: 3;
-    position: relative;
-    left: 50%;
-    bottom: 17.5%;
-    z-index: 3;
-}
-
-svg {
-    pointer-events: none;
-}
 
 a:visited {
     color: white;
+
+    /* Her har vi simpel kode som passer på at lenker som jeg har vært innom før, 
+    er samme farge som resten av teksten, altså hvit. */
 }
+
