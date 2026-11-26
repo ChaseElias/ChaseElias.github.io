@@ -177,6 +177,20 @@ footer img:hover {
     og at det blir ferre bokser som vises dersom skjermen er mindre  */
 }
 
+@media (max-width: 900px) {
+    .prosjekter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .prosjekter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Denne delen i tillegg til den over, sørger for at det er færre bokser om det er mindre skjermer */
+}
+
 .prosjekter-grid img:hover {
     scale: 1.025;
 
