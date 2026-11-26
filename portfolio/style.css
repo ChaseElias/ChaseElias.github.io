@@ -104,6 +104,10 @@ main   {
     /* Denne delen midtstiller alt på skjermen, og passer på at det er litt mellomrom og luft mellom ting */
 }
 
+main a {
+    color: white;
+}
+
 main a:hover {
     color: rgb(194, 193, 193);
 
